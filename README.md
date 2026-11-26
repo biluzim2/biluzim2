@@ -1,33 +1,31 @@
- 👋 Olá! Eu sou João Vittor
+# Olá! Sou João Vittor
 
-Estudante de programação
-🐍 Atualmente estudando **Python**
- Aprendendo **MySQL e Banco de Dados**
- Utilizando **Git e GitHub**
- Sempre aprendendo e criando novos projetos
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, interessado em desenvolvimento de software e tecnologia.
 
----
+Atualmente, estou desenvolvendo meus conhecimentos em programação, com foco em Python, bancos de dados e boas práticas de desenvolvimento.
 
-Minhas Tecnologias:
+## Tecnologias e ferramentas
 
- 🐍 Python
- 🗄️ MySQL
- 🔧 Git
-🐙 GitHub
- 💻 VS Code
+- Python
+- MySQL
+- Git e GitHub
+- Visual Studio Code
 
- Atualmente estudando
+## Atualmente estudando
 
-Estou desenvolvendo meus conhecimentos em programação através de exercícios e projetos práticos, principalmente utilizando **Python e MySQL**.
+- Programação Orientada a Objetos com Python
+- Banco de Dados relacionais e SQL
+- Desenvolvimento de aplicações
+- Arquitetura MVC (Model-View-Controller)
 
- - Projetos
+## Projetos
 
-Aqui você encontrará projetos desenvolvidos durante minha jornada de aprendizado em programação.
+Neste perfil, compartilho projetos desenvolvidos durante minha formação acadêmica e minha jornada de aprendizado em programação.
 
-Meu Objetivo é:
+Busco aplicar na prática os conhecimentos adquiridos, desenvolver soluções e aprimorar minhas habilidades técnicas.
 
-Evoluir constantemente como desenvolvedor, aprender novas tecnologias e transformar ideias em projetos reais.
+## Objetivo
 
+Meu objetivo é evoluir como desenvolvedor, adquirir experiência profissional e construir soluções utilizando tecnologia para resolver problemas reais.
 
- Obrigado por visitar meu perfil!
-
+Obrigado pela visita!
